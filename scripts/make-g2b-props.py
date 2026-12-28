@@ -1,4 +1,8 @@
-"""Generate sticker-style prop sprites for 新交际英语二下 units (emoji in soft circle)."""
+"""Generate sticker-style prop sprites for 新交际英语二下 units (emoji in soft circle).
+
+[已废弃] 二下图标已改用 3D 卡通透明贴纸（见 scripts/process-g2b-icons.py），
+运行本脚本会把新版图标覆盖回旧的 emoji 圆贴纸，请勿再执行。
+"""
 
 from __future__ import annotations
 

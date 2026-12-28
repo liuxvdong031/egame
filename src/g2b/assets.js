@@ -11,7 +11,7 @@ const propIds = [
 ];
 
 export const G2B_SPRITES = Object.fromEntries(
-  propIds.map((id) => [id, `/sprites/g2b-prop-${id}.webp`]),
+  propIds.map((id) => [id, `/sprites/g2b-prop-${id}.webp?v=2`]),
 );
 
 export const G2B_BUILDINGS = {

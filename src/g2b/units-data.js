@@ -1,7 +1,7 @@
 // 新交际英语 二年级下（王建平主编）单元内容数据
 // 依据教材 The ABC song / Unit 1-6 / Wrap up / This is Beijing! 编写
 
-const P = (id) => `/sprites/g2b-prop-${id}.webp`;
+const P = (id) => `/sprites/g2b-prop-${id}.webp?v=2`;
 
 const DEFAULT_STATIONS = [
   { id: "song", icon: "🎵", label: "歌谣跟读", skill: "listen" },
